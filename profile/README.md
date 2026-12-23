@@ -34,7 +34,8 @@ Ideally, your Component should have an impact for **both Desktop and XR users**,
 Your repository must include a `README.md` containing:
 
 - **Logo** — Logo of your Component, ideally following the style of the other ESA Components.
-- **Solution** — Name and short description (**20 words max**).
+- **Name** — Name of the component
+- **Description** — Add a short description (**20 words max**).
 - **Hack Track** — Select the appropriate [Hack Track](https://xr.esa.int/hackathon/#online#tracks) of your solution.
 - **Team** — Team name and developer names.
 - **Video** — Explanatory demo (**1 minute max**).
@@ -59,7 +60,7 @@ Solutions will be scored from **0 to 5** for each criterion and weighted into a 
 
 **Scoring:** 0 — Not demonstrated · 1 — Very weak · 2 — Below expectations · 3 — Good · 4 — Very good · 5 — Outstanding
 
-Jury members will also provide a short justification for their scores.
+Jury members may also provide a short justification for their scores.
 
 ## 📦 Final Submission
 
