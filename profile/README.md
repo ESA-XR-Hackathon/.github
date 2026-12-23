@@ -35,6 +35,7 @@ Your repository must include a `README.md` containing:
 
 - **Logo** — Logo of your Component, ideally following the style of the other ESA Components.
 - **Solution** — Name and short description (**20 words max**).
+- **Hack Track** — Select the appropriate [Hack Track](https://xr.esa.int/hackathon/#online#tracks) of your solution.
 - **Team** — Team name and developer names.
 - **Video** — Explanatory demo (**1 minute max**).
 - **More information** — Usage details, additional pictures, videos, etc.
